@@ -243,6 +243,26 @@ nav{
 .skill-card.y .stag{background:rgba(160,118,10,0.1);color:#7A5800}
 .skill-card.t .stag{background:rgba(0,180,166,0.12);color:var(--teal)}
 
+/* ── PROJECTS ─── */
+.projects{padding:0 6vw 100px;scroll-margin-top:104px}
+.proj-intro{font-size:0.93rem;font-weight:300;color:var(--muted);line-height:1.8;max-width:620px;margin-bottom:36px}
+.proj-intro strong{color:var(--ink);font-weight:600}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.proj-card{
+  background:#fff;border:1.5px solid var(--border);
+  border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.proj-shot{display:block;border-bottom:1.5px solid var(--border)}
+.proj-shot img{display:block;width:100%;height:auto}
+.proj-body{padding:26px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.proj-for{font-size:0.67rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--violet);margin-bottom:10px}
+.proj-name{font-size:1.1rem;font-weight:700;color:var(--ink);letter-spacing:-0.02em;margin-bottom:9px}
+.proj-desc{font-size:0.83rem;color:var(--muted);line-height:1.65;margin-bottom:16px}
+.proj-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:22px}
+.proj-tags .stag{background:var(--violet-light);color:var(--violet)}
+.proj-body .btn-v{margin-top:auto}
+
 /* ── EXPERIENCE ─── */
 .experience{
   padding:100px 6vw;
@@ -378,10 +398,15 @@ footer{
 
 /* ── RESPONSIVE ─── */
 @media(max-width:1024px){
+  .nav-links{gap:18px}
+  .nav-logo,.nav-cta{white-space:nowrap}
   .skills-grid{grid-template-columns:repeat(2,1fr)}
   .cert-grid{grid-template-columns:repeat(2,1fr)}
   .exp-item{grid-template-columns:40px 150px 1fr;gap:0 20px}
   .exp-arr{display:none}
+}
+@media(max-width:860px){
+  .nav-links{display:none}
 }
 @media(max-width:768px){
   .hero-inner{flex-direction:column;padding:40px 5vw 0;align-items:flex-start;gap:32px}
@@ -394,6 +419,7 @@ footer{
   .exp-idx,.exp-arr{display:none}
   .exp-meta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}
   .edu-grid{grid-template-columns:1fr}
+  .proj-grid{grid-template-columns:1fr}
   .cert-grid{grid-template-columns:1fr}
   .contact-inner{grid-template-columns:1fr;padding:40px 28px;gap:36px}
   footer{flex-direction:column;gap:6px;text-align:center}
@@ -414,6 +440,7 @@ footer{
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#certifications">Certifications</a></li>
@@ -559,6 +586,47 @@ footer{
         <span class="stag">English (Native)</span>
         <span class="stag">Hindi (C2)</span>
         <span class="stag">Documentation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="skills-hdr">
+    <h2 class="sec-title reveal" style="margin-bottom:0">PROJECTS</h2>
+    <div class="eyebrow reveal" style="margin-bottom:0">Prototype</div>
+  </div>
+  <p class="proj-intro reveal"><strong>QueueSwap Hire</strong> is a prototype for filling one-day shifts in Riga. An employer describes the shift in one sentence and gets a ranked list of people who are free, close by and reliable. Everyone in the demo is invented.</p>
+  <div class="proj-grid">
+    <div class="proj-card reveal">
+      <a class="proj-shot" href="https://queueswap-hire-owner.netlify.app/" target="_blank" rel="noopener"><img src="images/queueswap-owner.jpg" width="1185" height="592" loading="lazy" alt="QueueSwap Hire agency screen with a box for giving the back office a task"></a>
+      <div class="proj-body">
+        <div class="proj-for">For business owners</div>
+        <h3 class="proj-name">QueueSwap Hire: owner view</h3>
+        <p class="proj-desc">Includes the hiring and job seeker screens, plus the agency back office, where six AI assistants cover matching, rule checks, support cases and the daily summary.</p>
+        <div class="proj-tags">
+          <span class="stag">Shift matching</span>
+          <span class="stag">AI back office</span>
+          <span class="stag">Rule checks</span>
+          <span class="stag">Activity log</span>
+        </div>
+        <a class="btn-v" href="https://queueswap-hire-owner.netlify.app/" target="_blank" rel="noopener">Open owner view</a>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <a class="proj-shot" href="https://queueswap-hire.netlify.app/" target="_blank" rel="noopener"><img src="images/queueswap-users.jpg" width="1185" height="592" loading="lazy" alt="QueueSwap Hire home screen asking who is needed for tomorrow"></a>
+      <div class="proj-body">
+        <div class="proj-for">For users</div>
+        <h3 class="proj-name">QueueSwap Hire: public view</h3>
+        <p class="proj-desc">Describe a shift, see who fits and why each person was suggested, or switch sides and use it as someone looking for work.</p>
+        <div class="proj-tags">
+          <span class="stag">Shift matching</span>
+          <span class="stag">Match reasons</span>
+          <span class="stag">Job board</span>
+          <span class="stag">Job seeker view</span>
+        </div>
+        <a class="btn-v" href="https://queueswap-hire.netlify.app/" target="_blank" rel="noopener">Open public view</a>
       </div>
     </div>
   </div>
